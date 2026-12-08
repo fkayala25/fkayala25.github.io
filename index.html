@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Francisco Ayala IV Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0e1a2b;--mute:#566377;--panel:#eef2f7;--line:#cfd8e5;--acc:#1f5fd0}
+@media (prefers-color-scheme:dark){:root{--bg:#0b121e;--ink:#e8eef7;--mute:#9aa8bd;--panel:#131d2e;--line:#26354d;--acc:#7aa7ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.2;margin:0}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:flex-end;gap:24px;padding:14px 20px;z-index:2}
+nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a.on{color:var(--ink);font-weight:600}
+main{max-width:680px;margin:0 auto;padding:40px 20px 80px}.view{display:none}.view.on{display:block}
+h2{font-size:34px;text-align:center;margin:56px 0 20px}h2:after{content:"";display:block;width:48px;height:3px;background:var(--acc);margin:12px auto 0}
+.sub{text-align:center;color:var(--mute)}a{color:var(--acc)}
+.ph{border:2px dashed var(--line);background:var(--panel);color:var(--mute);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px}
+li{margin:6px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#projects">Projects</a><a href="#flight">Flight</a><a href="#experience">Experience</a><a href="#resume">Resume</a></nav>
+<main>
+<section class="view on" id="v-home">
+<style>.hero{background:var(--panel);padding:36px 20px;text-align:center}.hero .ph{width:200px;height:200px;margin:0 auto 24px;background:var(--bg)}.hero .head{width:220px;height:220px;object-fit:cover;display:block;margin:0 auto 24px}.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.hero h1{font-size:36px;letter-spacing:.02em}.btn{display:inline-block;border:2px solid var(--ink);color:var(--ink);padding:9px 36px;margin-top:20px;font-weight:600;text-decoration:none}</style>
+<div class="hero"><img class="head" src="media/head.jpg" alt="Francisco Ayala IV">
+<h1>FRANCISCO AYALA IV</h1>
+<p>Mechanical Engineer (Student) · Aerospace Focus<br>Rutgers University–New Brunswick</p>
+<div class="cta"><a class="btn" href="mailto:fkayala25@gmail.com">EMAIL ME</a><a class="btn" href="https://www.linkedin.com/in/francisco-ayala-iv-81719a325/" target="_blank" rel="noopener">LINKEDIN</a></div>
+<p class="sub">fkayala25@gmail.com</p></div>
+<h2>About Me</h2>
+<p>I'm a mechanical engineering student at Rutgers, expected to graduate in May 2029, and I plan to specialize in aerospace. I want to design aircraft and the hardware that goes into them. I work on aerodynamics with Rutgers Airborne, our AIAA student aircraft design team, and my interest in flight grew through OBAP's ACE Academy, where I logged flight orientation, simulator and hands-on flight hours.</p>
+</section>
+
+<section class="view" id="v-projects">
+<style>.proj{margin-bottom:64px}.proj .ph{height:240px;margin-top:18px}.proj h2{margin-bottom:12px}</style>
+<article class="proj"><h2>Rutgers Airborne</h2><p class="sub">AIAA student aircraft design team · 2025 – Present</p>
+<ul><li>Aerodynamics subteam (Fall 2026 – Present): learning airfoil geometry, aerodynamic design principles and airfoil-design software to improve lift-to-drag ratio</li><li>Previously on the mission subteam (Fall 2025 – 2026)</li></ul><figure><img src="media/plane.jpg" alt="Team aircraft in the shop, showing internal structure and motor" loading="lazy"><figcaption>Team aircraft in the shop, showing internal structure and motor</figcaption></figure><figure><img src="media/paint.jpg" alt="Masking and painting a Rutgers block R" loading="lazy"><figcaption>Masking and painting a Rutgers block R</figcaption></figure></article>
+<article class="proj"><style>figure{margin:28px 0}figure img,figure video{display:block;max-width:100%;max-height:640px;margin:0 auto}figcaption{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}</style>
+<h2>Inclusive Interactive Toy</h2><p class="sub">Press-to-light toy for ages 5–7 · Team of three · Fall 2025</p>
+<figure><img src="media/toy.jpg" alt="3D-printed prototype" loading="lazy"><figcaption>3D-printed prototype</figcaption></figure>
+<h3>Challenge</h3><p>Design a safe, accessible toy that fits a 4 × 4 × 6 in box, applies three universal design principles (size and space, low physical effort, equitable use), and works for left- or right-handed children.</p>
+<h3>How it works</h3><p>Pressing the head compresses an internal spring and drives a stem into a push button, lighting an LED. Releasing it lets the spring reset the head and open the circuit.</p>
+<figure><video src="media/demo.mp4" controls muted loop playsinline preload="metadata"></video><figcaption>Press-and-light demo</figcaption></figure>
+<figure><img src="media/sketch.jpg" alt="Concept sketches" loading="lazy"><figcaption>Concept sketches</figcaption></figure>
+<figure><img src="media/cad.jpg" alt="Onshape section view of the body" loading="lazy"><figcaption>Onshape section view of the body</figcaption></figure>
+<figure><img src="media/drawing.jpg" alt="Dimensioned engineering drawing" loading="lazy"><figcaption>Dimensioned engineering drawing</figcaption></figure>
+<figure><img src="media/wiring.jpg" alt="Internal wiring and push button" loading="lazy"><figcaption>Internal wiring and push button</figcaption></figure>
+<h3>What failed on the first prototype</h3><ul><li>Peg, protoboard, battery holder and light hole dimensions were off</li><li>The top kept sticking, and a different spring was needed</li><li>It came out slightly over the 4 in limit, and some weak features broke off</li></ul>
+<p>The final prototype met the size and function requirements. Next steps: stronger internal mounts, thicker weak features and more tolerance margin.</p></article>
+</section>
+
+<section class="view" id="v-flight">
+<style>figure{margin:28px 0}figure img,figure video{display:block;max-width:100%;max-height:640px;margin:0 auto}figcaption{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}</style>
+<h2>Flight Experience</h2><p class="sub">Hands-on flight time and aviation education, 2021 – 2025</p>
+<figure><img src="media/flying.jpg" alt="At the controls in flight" loading="lazy"><figcaption>At the controls in flight</figcaption></figure>
+<figure><video src="media/controls.mp4" controls muted playsinline preload="metadata"></video><figcaption>Flying with OBAP Tampa ACE Academy</figcaption></figure>
+<figure><img src="media/yoke.jpg" alt="Cessna 172 Skyhawk at 2,000 ft" loading="lazy"><figcaption>Cessna 172 Skyhawk at 2,000 ft</figcaption></figure>
+<figure><video src="media/view.mp4" controls muted playsinline preload="metadata"></video><figcaption>View from the cockpit</figcaption></figure>
+<figure><img src="media/ace.jpg" alt="OBAP Tampa ACE Academy" loading="lazy"><figcaption>OBAP Tampa ACE Academy</figcaption></figure>
+<figure><img src="media/da40.jpg" alt="Diamond DA40 trainer" loading="lazy"><figcaption>Diamond DA40 trainer</figcaption></figure>
+</section>
+
+<section class="view" id="v-experience">
+<style>.row{border-left:3px solid var(--acc);padding-left:16px;margin:24px 0}.row span{color:var(--mute);font-size:14px}.row p{margin:4px 0}</style>
+<h2>Leadership</h2>
+<div class="row"><h3>Director of Technology, Rutgers Residence Hall Association</h3><span>2026 – Present</span><p>Supported moving residence-hall elections from GetInvolved to Qualtrics and organized election data for 17 hall groups.</p></div>
+<h2>Aviation</h2>
+<div class="row"><h3>OBAP ACE Academy</h3><span>2021 – 2025</span><p>Airline-sponsored programs in flight mechanics, aerodynamics and aviation careers.</p></div>
+<div class="row"><h3>Aviation Club, Core Member</h3><span>2021 – 2025</span><p>Flight simulation, aircraft model configuration and structural aviation mechanics.</p></div>
+<h2>Certificates</h2>
+<figure><img src="media/cert.jpg" alt="OBAP Tampa ACE Academy Summer Program, July 31 – August 4, 2023" loading="lazy"><figcaption>OBAP Tampa ACE Academy Summer Program, July 31 – August 4, 2023</figcaption></figure>
+<h2>Skills</h2>
+<p>Onshape, parametric modeling, CAD assemblies, PLA 3D printing, MATLAB, Photoshop, Excel, Qualtrics</p>
+<h2>Memberships</h2>
+<ul><li>National Society of Black Engineers</li><li>Hispanic Scholarship Fund (2025 – Present)</li><li>Alpha Phi Alpha, Alpha G.E.N.T.S. Mentoring Program (2021 – 2025)</li></ul>
+</section>
+<section class="view" id="v-resume">
+<style>#v-resume img{width:100%;border:1px solid var(--line);background:#fff}nav{gap:16px;flex-wrap:wrap}</style>
+<h2>Resume</h2>
+<p class="sub"><a href="media/resume.pdf" download="Francisco Ayala Resume.pdf">Download PDF</a></p>
+<img src="media/resumepage.jpg" alt="Resume of Francisco Ayala IV, Fall 2026">
+</section>
+
+</main>
+<script>
+function show(){var h=location.hash.slice(1);if(['home','projects','flight','experience','resume'].indexOf(h)<0)h='home';
+document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id==='v-'+h)});
+document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+h)});window.scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
